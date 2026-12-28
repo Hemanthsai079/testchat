@@ -1,0 +1,5 @@
+fastAPT
+pydantic 
+gorq
+dotenv
+langchain_gorq
