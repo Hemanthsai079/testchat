@@ -11,5 +11,5 @@ app.include_router(health_router)
 def home():
     return {"message": "sai chatbot API is running"}
 
-from src.ui import router as ui_router
-app.include_router(ui_router)
+# from src.ui import router as ui_router
+# app.include_router(ui_router)
